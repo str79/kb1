@@ -1,2 +1,4 @@
-# kb1
-king's bounty 1 map
+# blank
+Engine version see in help.
+Help read on runing programm.
+Run index.html..
